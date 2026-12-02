@@ -1,5 +1,7 @@
 # 🚗 Playwright Insurance Automation Project
 
+[![Playwright Tests](https://github.com/KS6000/Playwright-Insurance/actions/workflows/playwright.yml/badge.svg)](https://github.com/KS6000/Playwright-Insurance/actions/workflows/playwright.yml)
+
 ## 📌 Project Overview
 
 This project demonstrates end-to-end UI test automation
